@@ -32,3 +32,5 @@ Open `http://localhost:8000`.
 ## Publish on GitHub Pages
 
 Push these files to a GitHub repository. In its **Settings → Pages**, choose **Deploy from a branch**, select the branch and `/ (root)`, and save. GitHub will provide the site URL. Each later change to `apps.json` or a screenshot will appear after Pages republishes. All files and links in a public repository are public; do not put secrets in the control file.
+
+The app list is revalidated on each page load. When updating `styles.css` or `app.js`, also change its `v` query parameter in `index.html` so browsers request the new file. GitHub Pages can cache the HTML and screenshots for a short time; a hard refresh or a new screenshot filename can help when an old version remains visible.

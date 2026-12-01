@@ -92,7 +92,7 @@ document.addEventListener('keydown', event => {
 
 async function loadApps() {
   try {
-    const response = await fetch('apps.json');
+    const response = await fetch('apps.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`Unable to load apps.json (HTTP ${response.status}).`);
     apps = validateApps(await response.json());
     search.disabled = false;
