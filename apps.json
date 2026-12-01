@@ -16,6 +16,14 @@
     "image": "unigib-mem.png"
   },
   {
+    "name": "Little Man Computer",
+    "category": "SYSTEMS",
+    "description": "Write and run programs while exploring the CPU, memory and fetch-decode-execute cycle.",
+    "url": "https://main.d3tq1x4i23k34r.amplifyapp.com/",
+    "repository": "https://github.com/unigib/lmc-unigib",
+    "image": "lmc-unigib.png"
+  },
+  {
     "name": "S3 Storage Portal",
     "category": "CLOUD COMPUTING",
     "description": "Explore cloud storage architecture and experiment with presigned S3 transfers.",
