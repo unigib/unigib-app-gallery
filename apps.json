@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Subnet Calculator",
+    "category": "NETWORKING",
+    "description": "Explore IPv4 networks, address ranges and subnet masks in an interactive calculator.",
+    "url": "https://ug-subnet-calculator.vercel.app",
+    "repository": "https://github.com/unigib/UGSubnetCalculator",
+    "image": "UGSubnetCalculator.png"
+  },
+  {
+    "name": "Memory Bus Simulator",
+    "category": "SYSTEMS",
+    "description": "Get hands-on with a 16-bit address bus, data operations and a live memory map.",
+    "url": "https://unigib-mem.vercel.app",
+    "repository": "https://github.com/unigib/unigib-mem",
+    "image": "unigib-mem.png"
+  },
+  {
+    "name": "S3 Storage Portal",
+    "category": "CLOUD COMPUTING",
+    "description": "Explore cloud storage architecture and experiment with presigned S3 transfers.",
+    "url": "https://s3aws.vercel.app",
+    "repository": "https://github.com/unigib/s3aws",
+    "image": "s3aws.png"
+  },
+  {
+    "name": "Student Workspace",
+    "category": "LEARNING",
+    "description": "A learning demonstrator for keeping computer science projects moving forward.",
+    "url": "https://flask-ivory-nine.vercel.app",
+    "repository": "https://github.com/unigib/flask",
+    "image": "flask.png"
+  }
+]
