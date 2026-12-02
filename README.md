@@ -1,6 +1,6 @@
 # UniGib App Gallery
 
-A static gallery whose app list lives in [`apps.json`](apps.json). No database, framework, or build step is needed.
+A static library of computing learning tools whose app list lives in [`apps.json`](apps.json). Students can search and filter the tools by topic. No database, framework, or build step is needed.
 
 ## Add or change an app
 
@@ -17,7 +17,7 @@ Edit `apps.json` in GitHub and add an entry to the array:
 }
 ```
 
-Upload the screenshot PNG to this repository and use its relative path in `image`. All six fields are required; `url` and `repository` must be full HTTP or HTTPS links. Apps appear in the order listed. Remember the comma between entries. The gallery displays a placeholder if a screenshot cannot be loaded.
+Upload the screenshot PNG to this repository and use its relative path in `image`. All six fields are required; `url` and `repository` must be full HTTP or HTTPS links. Apps appear in the order listed. The `category` values automatically create the topic filters, so use the same value for apps in the same topic. Remember the comma between entries. The gallery displays a placeholder if a screenshot cannot be loaded.
 
 ## Run locally
 

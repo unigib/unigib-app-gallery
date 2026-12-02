@@ -2,7 +2,9 @@ const grid = document.querySelector('#app-grid');
 const feedback = document.querySelector('#feedback');
 const count = document.querySelector('#app-count');
 const search = document.querySelector('#search');
+const topicFilters = document.querySelector('#topic-filters');
 let apps = [];
+let selectedCategory = '';
 
 function isHttpUrl(value) {
   try {
@@ -73,12 +75,30 @@ function createCard(app, index) {
 function render() {
   const query = search.value.trim().toLowerCase();
   const matches = apps.filter(app =>
+    (!selectedCategory || app.category === selectedCategory) &&
     [app.name, app.category, app.description].some(value => value.toLowerCase().includes(query))
   );
   grid.replaceChildren(...matches.map(app => createCard(app, apps.indexOf(app))));
   count.textContent = String(matches.length).padStart(2, '0');
-  feedback.textContent = matches.length ? '' : (query ? 'No projects match your search.' : 'No apps have been added yet.');
+  feedback.textContent = matches.length ? '' : (query || selectedCategory ? 'No tools match your search and topic. Try another search or topic.' : 'No learning tools have been added yet.');
   feedback.hidden = matches.length > 0;
+}
+
+function renderTopics() {
+  const categories = ['', ...new Set(apps.map(app => app.category))];
+  topicFilters.replaceChildren(...categories.map(category => {
+    const button = element('button', 'topic-filter', category || 'All topics');
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(category === selectedCategory));
+    button.addEventListener('click', () => {
+      selectedCategory = category;
+      topicFilters.querySelectorAll('button').forEach(item => {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+      render();
+    });
+    return button;
+  }));
 }
 
 search.addEventListener('input', render);
@@ -96,6 +116,7 @@ async function loadApps() {
     if (!response.ok) throw new Error(`Unable to load apps.json (HTTP ${response.status}).`);
     apps = validateApps(await response.json());
     search.disabled = false;
+    renderTopics();
     render();
   } catch (error) {
     console.error('Unable to load the app gallery:', error);
