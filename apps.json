@@ -8,6 +8,22 @@
     "image": "UGSubnetCalculator.png"
   },
   {
+    "name": "Digital Signal Visualizer",
+    "category": "NETWORKING",
+    "description": "Visualize digital signals and explore line encoding techniques including NRZ and Manchester.",
+    "url": "https://main.d3nrcvrcw48ghq.amplifyapp.com/",
+    "repository": "https://github.com/unigib/dsv",
+    "image": "dsv.png"
+  },
+  {
+    "name": "TCP/IP Network Stack Simulator",
+    "category": "NETWORKING",
+    "description": "Follow data through the TCP/IP layers and experiment with network connections.",
+    "url": "https://main.d1zf7fnlazvzg9.amplifyapp.com/",
+    "repository": "https://github.com/unigib/tcp-ip-simulator",
+    "image": "tcp-ip-simulator.png"
+  },
+  {
     "name": "Memory Bus Simulator",
     "category": "SYSTEMS",
     "description": "Get hands-on with a 16-bit address bus, data operations and a live memory map.",
