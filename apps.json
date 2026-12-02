@@ -48,6 +48,14 @@
     "image": "os-process.png"
   },
   {
+    "name": "OS Lab",
+    "category": "SYSTEMS",
+    "description": "Explore how an operating system manages memory and processes with a simulated C playground and terminal.",
+    "url": "https://main.d29cplusrlwdq8.amplifyapp.com/",
+    "repository": "https://github.com/unigib/unigib-os-simulator",
+    "image": "unigib-os-simulator.png"
+  },
+  {
     "name": "6502 Assembler & Emulator",
     "category": "SYSTEMS",
     "description": "Assemble and run 6502 programs while exploring CPU registers and memory.",
