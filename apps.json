@@ -24,6 +24,14 @@
     "image": "tcp-ip-simulator.png"
   },
   {
+    "name": "Hamming Code Challenge",
+    "category": "NETWORKING",
+    "description": "Practise finding transmission errors using Hamming codes and parity checks.",
+    "url": "https://main.dp5luzmpvtvqp.amplifyapp.com/hamming-game.html",
+    "repository": "https://github.com/unigib/hamming",
+    "image": "hamming.png"
+  },
+  {
     "name": "Memory Bus Simulator",
     "category": "SYSTEMS",
     "description": "Get hands-on with a 16-bit address bus, data operations and a live memory map.",
