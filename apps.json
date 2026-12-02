@@ -40,6 +40,30 @@
     "image": "lmc-unigib.png"
   },
   {
+    "name": "Process Memory Playground",
+    "category": "SYSTEMS",
+    "description": "Explore process memory, stack frames and heap allocation in an interactive simulation.",
+    "url": "https://main.d39s6nkxny6mue.amplifyapp.com/",
+    "repository": "https://github.com/unigib/os-process",
+    "image": "os-process.png"
+  },
+  {
+    "name": "6502 Assembler & Emulator",
+    "category": "SYSTEMS",
+    "description": "Assemble and run 6502 programs while exploring CPU registers and memory.",
+    "url": "https://main.d3uomkdgr7h8jv.amplifyapp.com/",
+    "repository": "https://github.com/unigib/6502-unigib",
+    "image": "6502-unigib.png"
+  },
+  {
+    "name": "Pac-Man Project Demo",
+    "category": "LEARNING",
+    "description": "Explore a browser game project demonstrating JavaScript, game logic and canvas rendering.",
+    "url": "https://main.d39i6s0iu2w7pr.amplifyapp.com/",
+    "repository": "https://github.com/unigib/pacman-unigib",
+    "image": "pacman-unigib.png"
+  },
+  {
     "name": "S3 Storage Portal",
     "category": "CLOUD COMPUTING",
     "description": "Explore cloud storage architecture and experiment with presigned S3 transfers.",
