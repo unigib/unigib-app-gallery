@@ -40,6 +40,14 @@
     "image": "unigib-mem.png"
   },
   {
+    "name": "Cache Lab",
+    "category": "SYSTEMS",
+    "description": "Explore how direct-mapped cache memory works with an interactive simulator.",
+    "url": "https://main.d1elmylk7e1zli.amplifyapp.com/",
+    "repository": "https://github.com/unigib/dm-cache",
+    "image": "dm-cache.png"
+  },
+  {
     "name": "Little Man Computer",
     "category": "SYSTEMS",
     "description": "Write and run programs while exploring the CPU, memory and fetch-decode-execute cycle.",
