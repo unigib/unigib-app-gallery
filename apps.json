@@ -24,6 +24,14 @@
     "image": "tcp-ip-simulator.png"
   },
   {
+    "name": "TCP Sliding Window Protocol Simulator",
+    "category": "NETWORKING",
+    "description": "Explore flow control and retransmission with Go Back N and Selective Repeat simulations.",
+    "url": "https://main.d15sozu98q6if2.amplifyapp.com/",
+    "repository": "https://github.com/unigib/tcp-sliding-window-simulator",
+    "image": "tcp-sliding-window-simulator.png"
+  },
+  {
     "name": "Hamming Code Challenge",
     "category": "NETWORKING",
     "description": "Practise finding transmission errors using Hamming codes and parity checks.",
