@@ -64,6 +64,14 @@
     "image": "unigib-mem.png"
   },
   {
+    "name": "Chip Select Simulator",
+    "category": "SYSTEMS",
+    "description": "Explore address decoding and chip select signals on a simulated 16-bit address bus.",
+    "url": "https://main.d8dno9c9ns7sn.amplifyapp.com/",
+    "repository": "https://github.com/unigib/unigib-chipselect",
+    "image": "unigib-chipselect.png"
+  },
+  {
     "name": "Cache Lab",
     "category": "SYSTEMS",
     "description": "Explore how direct-mapped cache memory works with an interactive simulator.",
