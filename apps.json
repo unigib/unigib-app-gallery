@@ -40,6 +40,14 @@
     "image": "switching_sim.png"
   },
   {
+    "name": "Routing Simulator",
+    "category": "NETWORKING",
+    "description": "Explore how routers forward packets across networks using routing tables.",
+    "url": "https://main.di0xzj3nvnozh.amplifyapp.com/",
+    "repository": "https://github.com/unigib/routing_sim",
+    "image": "routing_sim.png"
+  },
+  {
     "name": "Hamming Code Challenge",
     "category": "NETWORKING",
     "description": "Practise finding transmission errors using Hamming codes and parity checks.",
