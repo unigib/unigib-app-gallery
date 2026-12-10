@@ -2,6 +2,8 @@
 
 A static library of computing learning tools whose app list lives in [`apps.json`](apps.json). Students can search and filter the tools by topic. No database, framework, or build step is needed.
 
+**Live implementation:** https://unigib.github.io/unigib-app-gallery/
+
 ## Add or change an app
 
 Edit `apps.json` in GitHub and add an entry to the array:
