@@ -112,6 +112,14 @@
     "image": "6502-unigib.png"
   },
   {
+    "name": "Travelling Salesman Problem Visualiser",
+    "category": "ALGORITHMS",
+    "description": "Compare travelling salesman algorithms as they find routes between UK cities.",
+    "url": "https://main.d2bf8vf9wjpfd0.amplifyapp.com/",
+    "repository": "https://github.com/unigib/travelling-salesman-algorithim",
+    "image": "travelling-salesman.png"
+  },
+  {
     "name": "Pac-Man Project Demo",
     "category": "LEARNING",
     "description": "Explore a browser game project demonstrating JavaScript, game logic and canvas rendering.",
